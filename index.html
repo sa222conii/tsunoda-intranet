@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ダッシュボード | 角田医院 イントラネット</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                角田医院 イントラネット
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">🏠</span>
+                    ダッシュボード
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📢</span>
+                    業務通達
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📘</span>
+                    マニュアル共有
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    連絡先一覧
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📅</span>
+                    イベント情報
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    各種申請
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📂</span>
+                    共有DB
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div style="font-size: 12px; color: var(--text-secondary);">
+                    バージョン 1.0.0<br>
+                    © 2026 Tsunoda Clinic
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" class="search-input" placeholder="マニュアル、通達を検索...">
+                </div>
+                <div class="user-menu">
+                    <button class="btn btn-outline" style="font-size: 13px;">ヘルプ</button>
+                    <div style="text-align: right;">
+                        <div style="font-size: 14px; font-weight: 600;">鈴木 花子</div>
+                        <div style="font-size: 11px; color: var(--text-secondary);">看護部 / 正社員</div>
+                    </div>
+                    <div class="user-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Hanako+Suzuki&background=0D8ABC&color=fff" alt="User"
+                            class="user-img">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Widgets -->
+            <div class="dashboard-container">
+                <div class="page-header">
+                    <h1 class="page-title">おはようございます、鈴木さん</h1>
+                    <p style="color: var(--text-secondary);">本日の業務連絡と予定を確認してください。</p>
+                </div>
+
+                <div class="grid-dashboard">
+                    <!-- Column 1 & 2: Notices & Main Info -->
+                    <div class="col-span-2 flex flex-col gap-md">
+                        <!-- Critical Notices -->
+                        <div class="card p-md">
+                            <h3 class="section-title">
+                                <span style="color: var(--accent-color);">⚠️</span> 重要なお知らせ
+                            </h3>
+                            <ul class="notice-list">
+                                <li class="notice-item">
+                                    <span class="notice-date">2026/01/08</span>
+                                    <span class="notice-category cat-critical">重要</span>
+                                    <a href="#">インフルエンザワクチン接種予約受付の変更について</a>
+                                </li>
+                                <li class="notice-item">
+                                    <span class="notice-date">2026/01/05</span>
+                                    <span class="notice-category cat-info">業務</span>
+                                    <a href="#">電子カルテシステムの定期メンテナンスのお知らせ (1/15)</a>
+                                </li>
+                                <li class="notice-item">
+                                    <span class="notice-date">2025/12/28</span>
+                                    <span class="notice-category cat-info">総務</span>
+                                    <a href="#">年末年始の休暇取得状況の報告について</a>
+                                </li>
+                            </ul>
+                            <div style="margin-top: 16px; text-align: right;">
+                                <a href="#" class="btn btn-outline" style="font-size: 12px;">すべて見る</a>
+                            </div>
+                        </div>
+
+                        <!-- Manual Updates -->
+                        <div class="card p-md">
+                            <h3 class="section-title">📚 最近更新されたマニュアル</h3>
+                            <ul class="notice-list">
+                                <li class="notice-item">
+                                    <span class="notice-date">10分前</span>
+                                    <span class="notice-category" style="background: #e0e0e0;">看護</span>
+                                    <a href="#">救急対応フローチャート (Ver 2.1)</a>
+                                </li>
+                                <li class="notice-item">
+                                    <span class="notice-date">2時間前</span>
+                                    <span class="notice-category" style="background: #e0e0e0;">事務</span>
+                                    <a href="#">新患受付手順書の改定について</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Quick Actions & Schedule -->
+                    <div class="col-span-1 flex flex-col gap-md">
+
+                        <!-- Quick Actions -->
+                        <div class="card p-md">
+                            <h3 class="section-title">⚡ クイックアクセス</h3>
+                            <div class="quick-actions">
+                                <div class="action-card">
+                                    <span class="action-icon">📅</span>
+                                    <div style="font-size: 13px; font-weight: 500;">シフト表</div>
+                                </div>
+                                <div class="action-card">
+                                    <span class="action-icon">✉️</span>
+                                    <div style="font-size: 13px; font-weight: 500;">Webメール</div>
+                                </div>
+                                <div class="action-card">
+                                    <span class="action-icon">💊</span>
+                                    <div style="font-size: 13px; font-weight: 500;">薬剤情報</div>
+                                </div>
+                                <div class="action-card">
+                                    <span class="action-icon">📝</span>
+                                    <div style="font-size: 13px; font-weight: 500;">施設予約</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Today's Events -->
+                        <div class="card p-md">
+                            <h3 class="section-title">📅 今後の予定</h3>
+                            <div class="event-list">
+                                <div class="event-item">
+                                    <div class="event-date-box">
+                                        <div class="event-day">08</div>
+                                        <div class="event-month">JAN</div>
+                                    </div>
+                                    <div class="event-details">
+                                        <div class="event-title">全体朝礼</div>
+                                        <div class="event-time">08:30 - 09:00 @会議室A</div>
+                                    </div>
+                                </div>
+                                <div class="event-item">
+                                    <div class="event-date-box">
+                                        <div class="event-day">12</div>
+                                        <div class="event-month">JAN</div>
+                                    </div>
+                                    <div class="event-details">
+                                        <div class="event-title">院内感染対策委員会</div>
+                                        <div class="event-time">13:00 - 14:00 @会議室B</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="margin-top: 12px; text-align: center;">
+                                <a href="#" style="font-size: 12px; font-weight: 500;">カレンダーへ</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

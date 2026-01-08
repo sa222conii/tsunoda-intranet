@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>職員ログイン | 医療法人社団 角田医院</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="login-logo">T</div>
+            <h2 style="margin-bottom: 8px; color: var(--primary-color);">医療法人社団 角田医院</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 32px;">職員用イントラネット</p>
+
+            <form onsubmit="event.preventDefault(); window.location.href='index.html';">
+                <div class="form-group">
+                    <label class="form-label" for="staff-id">職員ID</label>
+                    <input type="text" id="staff-id" class="form-input" placeholder="例: 10024" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="password">パスワード</label>
+                    <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">ログイン</button>
+            </form>
+
+            <div style="margin-top: 20px; font-size: 13px; color: var(--text-secondary);">
+                <a href="#" style="color: var(--text-secondary); text-decoration: underline;">パスワードをお忘れの方</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
